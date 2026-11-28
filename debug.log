@@ -1,0 +1,11 @@
++ cd /home/minsoo3.kim/dev/CROPI
+++ date +%Y%m%d_%H%M%S
++ export RUN_ID=20260713_102233_gsm8k_7b
++ RUN_ID=20260713_102233_gsm8k_7b
++ echo 'Starting GSM8K 20260713_102233_gsm8k_7b'
++ bash scripts/run_gsm8k_ab_7b.sh
+++ date +%Y%m%d_%H%M%S
++ export RUN_ID=20260713_102422_mmlu_7b
++ RUN_ID=20260713_102422_mmlu_7b
++ echo 'Starting MMLU 20260713_102422_mmlu_7b'
++ bash scripts/run_mmlu_ab_7b.sh

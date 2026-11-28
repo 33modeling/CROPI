@@ -1,0 +1,1 @@
+cd /home/minsoo3.kim/dev/CROPI && RUN_ID=$(date +%Y%m%d_%H%M%S)_gsm8k_7b bash scripts/run_gsm8k_ab_7b.sh > /data1/minsoo3.kim/cropi/logs/gsm8k_7b_run.log 2>&1 && RUN_ID=$(date +%Y%m%d_%H%M%S)_mmlu_7b bash scripts/run_mmlu_ab_7b.sh > /data1/minsoo3.kim/cropi/logs/mmlu_7b_run.log 2>&1

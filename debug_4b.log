@@ -1,0 +1,25 @@
++ cd /home/minsoo3.kim/dev/CROPI
++ echo ===========================================
+===========================================
++ echo 'Starting GSM8K Pipeline for Qwen3.5-4B'
+Starting GSM8K Pipeline for Qwen3.5-4B
++ echo ===========================================
+===========================================
+++ date +%Y%m%d_%H%M%S
++ export RUN_ID=20260713_203610_gsm8k_4b
++ RUN_ID=20260713_203610_gsm8k_4b
++ echo 'Run ID: 20260713_203610_gsm8k_4b'
++ bash scripts/run_gsm8k_ab_4b.sh
++ echo ===========================================
+===========================================
++ echo 'Starting MMLU Pipeline for Qwen3.5-4B'
+Starting MMLU Pipeline for Qwen3.5-4B
++ echo ===========================================
+===========================================
+++ date +%Y%m%d_%H%M%S
++ export RUN_ID=20260713_203659_mmlu_4b
++ RUN_ID=20260713_203659_mmlu_4b
++ echo 'Run ID: 20260713_203659_mmlu_4b'
++ bash scripts/run_mmlu_ab_4b.sh
++ echo 'All 4B pipelines completed.'
+All 4B pipelines completed.
