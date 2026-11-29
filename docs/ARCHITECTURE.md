@@ -608,3 +608,28 @@ valid_data_names = list(valid_name2grad_feature.keys())
 - [`docs/USAGE.md`](USAGE.md) — 환경 준비부터 재현·문제 해결까지
 - 저장소 루트의 `README.md`, `SETUP.md`, `VM_COMPAT.md` — 기존 문서
   (스테일 항목은 6.4절 참고)
+
+## 구현 구조와 검증 경로
+
+[ACL'26] Official Repository for for paper "Data-Efficient RLVR via Off-Policy Influence Guidance"
+
+
+### 실행과 구성
+
+`pyproject.toml`, `cropi/__init__.py`, `scripts/install.sh`, `scripts/install_venv.sh`, `scripts/preflight.sh`, `scripts/repair_vm_libs.sh`, `scripts/run_gsm8k.sh`, `scripts/run_mmlu.sh`
+
+### 코드에서 찾을 수 있는 동작
+
+| 구현 위치 | 함수 또는 타입 |
+|---|---|
+| `scripts/preflight.sh` | `load` |
+
+### 소스 배치
+
+추적 파일이 있는 주요 경로는 `cropi/`, `scripts/`, `figures/`, `docs/`입니다.
+
+### 적용 문서
+
+- `docs/ARCHITECTURE.md` (610행)
+
+검토 기준 커밋은 `28e34003ed6402ae578204ceaf18421743edf89a`입니다.
